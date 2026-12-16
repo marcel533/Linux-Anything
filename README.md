@@ -12,7 +12,7 @@ Works with Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI and OpenCode (
 
 ```bash
 git clone https://github.com/marcel533/Linux-Anything
-sh Linux-Anything/install.sh
+sh Linux-Anything/install/install.sh
 ```
 
 Then restart your tool.
@@ -48,9 +48,9 @@ Not everything can be ported natively. Some Windows and Android apps need Wine o
 
 | File | Content |
 |---|---|
-| `install.sh` | Installer |
+| `install/install.sh` | Installer |
 | `PROMPT.md` | Everything in one file, for AIs without skill support |
-| `install/anything/SKILL.md` | Workflow and rules |
-| `install/anything/references/strategies.md` | Strategy per app type |
-| `install/anything/references/equivalents.md` | Linux replacements for platform APIs |
-| `install/anything/references/packaging.md` | Package formats |
+| `install/SKILL.md` | Workflow and rules |
+| `install/references/strategies.md` | Strategy per app type |
+| `install/references/equivalents.md` | Linux replacements for platform APIs |
+| `install/references/packaging.md` | Package formats |
