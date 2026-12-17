@@ -22,6 +22,8 @@ Find out what the app is and what it is built with.
 
 Classify it using `references/strategies.md` (table of source types to Linux strategy).
 
+For closed-source apps you are allowed to analyze, use REA (https://github.com/morluto/rea, setup: `npx rea-agents setup`, needs Node.js; native binaries also need Hopper, Ghidra or IDA) to find out what each feature does. Ask the user before installing it.
+
 ### 2. Build the feature manifest (read the app and ALL functions)
 
 Read every source file that matters. Write `LINUX_PORT.md` in the project root containing:
@@ -39,6 +41,10 @@ Include:
 - Build-time and runtime dependencies
 
 Mark each item **portable** (works as is), **adapt** (needs a replacement), or **blocked** (no Linux equivalent yet, needs a workaround).
+
+### Early feasibility check
+
+Before porting, look for blockers: kernel drivers, anti-cheat, DRM, or hardware without Linux support. For Windows apps and games, check ProtonDB or the WineHQ AppDB if you have web access. Report any blocker to the user before doing further work.
 
 ### 3. Choose the strategy
 
@@ -69,6 +75,9 @@ Produce something the user can actually run:
 - A `run.sh` launcher
 - A `.desktop` file and icon so it appears in the app menu (KDE, GNOME)
 - At least one distributable format: **AppImage**, **Flatpak**, or **.deb / .rpm**. Pick the one that fits (see `references/packaging.md`).
+
+- Target x86_64 by default, and ARM64 (aarch64) if the user needs it. State which architectures were built and tested.
+- Test the package on a clean system (container or VM). Build AppImages on an older distribution so they also run with older glibc versions. If this is not possible here, say it is untested.
 
 ### 6. Verify against the manifest
 
