@@ -38,6 +38,12 @@ Open your app's folder in your AI tool and ask, for example:
 5. **Package** it with `build.sh`, `run.sh`, a `.desktop` file, an icon and an AppImage, Flatpak, .deb or .rpm.
 6. **Verify** each feature and report what works, what is partial and what is blocked.
 
+## Checks
+
+- **Before porting:** looks for blockers such as kernel drivers, anti-cheat or DRM, using ProtonDB and WineHQ where possible.
+- **Architectures:** x86_64 by default, ARM64 on request.
+- **After packaging:** tests on a clean system where possible and says so if it could not.
+
 ## Supported sources
 
 Electron, Tauri, Rust, Godot, Unity, Unreal, Qt, .NET, Java, Python, Flutter, Windows, macOS, Android, iOS, web apps and browser extensions.
@@ -64,3 +70,8 @@ Restart your AI tool afterwards. REA needs Node.js, and native binaries also nee
 | `install/references/strategies.md` | Strategy per app type |
 | `install/references/equivalents.md` | Linux replacements for platform APIs |
 | `install/references/packaging.md` | Package formats |
+| `LICENSE` | MIT license |
+
+## License
+
+[MIT](LICENSE)
