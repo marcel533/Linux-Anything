@@ -48,17 +48,7 @@ Open your app's folder in your AI tool and ask, for example:
 
 Electron, Tauri, Rust, Godot, Unity, Unreal, Qt, .NET, Java, Python, Flutter, Windows, macOS, Android, iOS, web apps and browser extensions.
 
-Not everything can be ported natively. Some Windows and Android apps need Wine or Waydroid, iOS apps need a new interface, and closed-source macOS apps usually cannot run.
-
-## Closed-source apps
-
-No source code? Use [REA (Reverse Engineer Anything)](https://github.com/morluto/rea) ([rea.tools](https://rea.tools/)) to analyze the app's binaries, JavaScript bundles, APKs or .NET assemblies. It helps your AI find out what each feature does, so you can add it to `LINUX_PORT.md` and rebuild it on Linux.
-
-```bash
-npx rea-agents setup
-```
-
-Restart your AI tool afterwards. REA needs Node.js, and native binaries also need Hopper, Ghidra or IDA. Only analyze software you own or are allowed to examine, and check its license first.
+Not everything can be ported natively. Some Windows and Android apps need Wine or Waydroid and iOS apps need a new interface.
 
 ## Files
 
