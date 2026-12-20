@@ -24,8 +24,6 @@ Find out what the app is and what it is built with.
 
 Classify it using `references/strategies.md` (table of source types to Linux strategy).
 
-For closed-source apps you are allowed to analyze, use REA (https://github.com/morluto/rea, setup: `npx rea-agents setup`, needs Node.js; native binaries also need Hopper, Ghidra or IDA) to find out what each feature does. Ask the user before installing it.
-
 ### 2. Build the feature manifest (read the app and ALL functions)
 
 Read every source file that matters. Write `LINUX_PORT.md` in the project root containing:
